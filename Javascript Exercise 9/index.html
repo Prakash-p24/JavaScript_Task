@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Date and Time</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="text-bg-light">
+  <div class="ms-5" >
+    <h1  style="padding: 20px;margin-top: 25px;">Date And Time</h1>
+    <div>
+        <div class="d-block:float-start" style="padding: 20px;">
+            <label class="fs-5">Year :</label>
+            <p class="d-inline" id="current-year"></p >
+        </div>
+        <div class="d-block:float-start"  style="padding: 20px;">
+            <label class="fs-5">Month :</label>
+            <p  class="d-inline"  id="current-month"></p>
+        </div>
+        <div class="d-block:float-start"  style="padding: 20px;">
+            <label class="fs-5">Date :</label>
+            <p  class="d-inline" id="current-date"></p>
+        </div>
+        <div class="d-block:float-start"  style="padding: 20px;">
+            <label class="fs-5">Hour :</label>
+            <p style="color: rgb(0, 0, 0);" class="d-inline" id="current-hour"></p>
+        </div>
+        <div class="d-block:float-start"  style="padding: 20px;">
+            <label class="fs-5">Minute :</label>
+            <p  class="d-inline" id="current-minute"></p>
+        </div>
+        <div class="d-block:float-start"   style="padding: 20px;">
+            <label class="fs-5">Seconds :</label>
+            <p  class="d-inline" id="current-seconds"></p>
+        </div>
+        <div class="d-block:float-start"  style="padding: 20px;">
+            <label class="fs-5">Milli Seconds :</label>
+            <p  class="d-inline" id="current-millisec"></p>
+        </div>
+        <div class="d-block:float-start"   style="padding: 20px;">
+            <label class="fs-5">Local Date & Time :</label>
+            <p  class="d-inline" id="local-date-time"></p>
+        </div>
+        <div class="d-block:float-start"  style="padding: 20px;">
+            <label class="fs-5">UTC :</label>
+            <p  class="d-inline" id="utc"></p>
+        </div>
+        <div class="d-block:float-start"  style="padding: 20px;">
+            <label class="fs-5">UTC- Milliseconds :</label>
+            <p  class="d-inline" id="utc-milliseconds"></p>
+        </div>
+        <div  style="padding: 20px;">
+            <button type="button" class="btn btn-primary" id="submit-btn">Show</button>
+            <button type="button" class="btn btn-dark" id="reset-msg">Reset</button>
+        </div>
+    </div>    
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="assets/js/date.js"></script>
+</body>
+</html>

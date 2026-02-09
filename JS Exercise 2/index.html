@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="assets/styles/bootstrap.min.css">
+</head>
+<body class="p-3 mb-2 bg-dark-subtle text-dark-emphasis">
+  
+  <div style="margin-top: 100px;">
+    
+   <div class="d-grid gap-1 col-4 mx-auto"  >
+      <label class="fs-2"  >Vowels or Consonent :</label><br>
+      <textarea  class="p-3 mb-2 bg-light text-dark" class="border" id="sentence" cols="80" rows="10"></textarea><br>
+      <div style="color: red;" id="error"></div>
+      <div class="d-grid gap-1 col-12 mx-auto" >
+      <button onclick="validation()" type="button" class="btn btn-success">Button</button>
+      <div style="color: green;" id="error_one"></div>
+      </div>
+      
+    </div>
+  </div>
+  
+  <script src="assets/js/Vowels.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  
+
+</body>
+</html>

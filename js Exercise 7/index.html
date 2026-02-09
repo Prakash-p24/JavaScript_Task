@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Sum and Multiply of Numbers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="text-bg-light p-3" > 
+  <div style="margin-top: 100px;">
+      <div class="d-grid gap-1 col-4 mx-auto">
+          <h2 class="pb-5" >Sum and Product of Numbers</h2>             
+          <label  class="fs-2">Enter Numbers:</label>
+          <input  type="text" id="user-input" placeholder="Enter numbers ....">            
+          <label class="fs-2">Result:</label>
+          <input  style="color: green;" type="text" id="result-msg" readonly>          
+          <div style="color: red;" id="error-msg" class="error"></div>             
+          <div class="text-center" >
+            <button class="btn btn-secondary"  id="sum-btn">Sum</button>
+            <button type="button" class="btn btn-primary" id="product-btn">Product</button>
+            <button class="btn btn-info" id="reset-btn">Reset</button>
+          </div>
+      </div>
+  </div>  
+<script src="assets/js/add.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

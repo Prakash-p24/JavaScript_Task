@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="assets/styles/bootstrap.min.css">
+</head>
+<body class="p-3 mb-2 bg-success-subtle text-success-emphasis">
+  
+  <div style="margin-top: 100px;">
+    
+   <div class="d-grid gap-1 col-4 mx-auto"  >
+      <label class="fs-2"  >String Function :</label><br>
+      <textarea  class="p-3 mb-2 bg-light text-dark" class="border" id="user-input" cols="80" rows="10" class="border border-secondary"></textarea><br>
+      <div style="color: red;" id="error"></div>
+      <div class="d-grid gap-1 col-12 mx-auto" >
+      <button onclick="validation()" type="button" class="btn btn-secondary">Submit</button>
+      <button onclick="refresh()" type="button" class="btn btn-primary">Reset</button>
+      <div>
+      <div style="color: green;" id="result-msg"></div>
+      <div style="color:red" id="error_two"></div>
+      </div>
+      </div>
+      
+    </div>
+  </div>
+  
+  <script src="assets/js/string.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  
+
+</body>
+</html>
